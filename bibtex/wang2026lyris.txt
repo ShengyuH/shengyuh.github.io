@@ -1,0 +1,8 @@
+@article{wang2026lyris,
+  title={{Lyris}: Layout-Guided Long Video Generation with Persistent 3D Memory},
+  author={Chen Wang and Jiahui Huang and Riccardo de Lutio and Alex Trevithick and
+          Bryan Chu and Jiawei Ren and Laura Leal-Taixé and Shengyu Huang and
+          Lingjie Liu and Haithem Turki},
+  journal={arXiv preprint arXiv:2611.31239},
+  year={2026},
+}

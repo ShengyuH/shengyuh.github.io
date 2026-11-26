@@ -1,0 +1,8 @@
+@article{shin2026m2r,
+  title={A Mesh to Remember: Persistent Appearance for Interactive Video Worlds},
+  author={Joonghyuk Shin and Alex Trevithick and Katarína Tóthová and Liyuan Zhu and
+          Shengyu Huang and Jaesik Park and Shalini {De Mello} and Laura Leal-Taixé and
+          Riccardo de Lutio and Haithem Turki},
+  journal={arXiv preprint arXiv:2611.32445},
+  year={2026},
+}
