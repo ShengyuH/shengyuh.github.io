@@ -1,0 +1,8 @@
+@article{song2026rover,
+  title={Rover: Interaction-Preserving Video Reshooting},
+  author={Chaoyue Song and Tianshi Cao and Kangxue Yin and Shengyu Huang and
+          Tianchang Shen and Zan Gojcic and Fayao Liu and Guosheng Lin and
+          Jiawei Ren},
+  journal={arXiv preprint arXiv:2612.04354},
+  year={2026},
+}

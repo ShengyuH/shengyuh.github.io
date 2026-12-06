@@ -1,0 +1,9 @@
+@article{zhu2026codecmem,
+  title={Fast and Adaptive Visual Memory for Video and World Models},
+  author={Liyuan Zhu and Chao Liu and Julius Berner and Tao Sun and Ying Shen and
+          Shengyu Huang and Tianye Li and Amrita Mazumdar and Rafał Karp and
+          Enting Liu and Haithem Turki and Gordon Wetzstein and Iro Armeni and
+          Shalini {De Mello} and Alex Trevithick},
+  journal={arXiv preprint arXiv:2612.04174},
+  year={2026},
+}
